@@ -1,0 +1,15 @@
+<!DOCTYPe html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <title>Результат</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<h1>Ответ сервера</h1>
+<p><strong>Ты написал:</strong></p>
+<blockquote>{{ user_message }}</blockquote>
+<p><strong>Серввер отвечает:</strong>  {{ rely }}</p>
+<p><a href="/">вернуться назад</a></p>
+</body>
+</html>
